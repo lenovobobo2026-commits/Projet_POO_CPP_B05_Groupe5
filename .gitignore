@@ -1,0 +1,9 @@
+# Fichiers produits par la compilation
+build/
+out/
+*.exe
+*.obj
+
+# Réglages personnels des éditeurs
+.vs/
+.vscode/
